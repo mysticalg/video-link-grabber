@@ -69,3 +69,5 @@ Run `npm test` in this folder with Node.js 20 or later. No npm packages need to 
 The packaged FFmpeg core adds about 31 MB to the unpacked extension. It runs locally; media is not uploaded to a conversion service. Versions, licenses, source links, and hashes are in [vendor/NOTICE.md](vendor/NOTICE.md).
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
