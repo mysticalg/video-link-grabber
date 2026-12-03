@@ -61,3 +61,5 @@ The extension's existing WebAssembly media tools retain their own notices.
 These checks do not promise that every YouTube video will download. YouTube
 availability and temporary HTTP errors remain subject to the same limitations
 as the Windows helper. Windows 1.4.2 remains a separate, unchanged installer.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
