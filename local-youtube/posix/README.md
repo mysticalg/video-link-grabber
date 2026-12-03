@@ -63,3 +63,5 @@ availability and temporary HTTP errors remain subject to the same limitations
 as the Windows helper. Windows 1.4.2 remains a separate, unchanged installer.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
