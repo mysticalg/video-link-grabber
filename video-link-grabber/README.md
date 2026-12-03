@@ -67,3 +67,5 @@ A `blob:` URL is a browser-local reference owned by the page that created it. Se
 Run `npm test` in this folder with Node.js 20 or later. No npm packages need to be installed to run the regression tests or load the extension.
 
 The packaged FFmpeg core adds about 31 MB to the unpacked extension. It runs locally; media is not uploaded to a conversion service. Versions, licenses, source links, and hashes are in [vendor/NOTICE.md](vendor/NOTICE.md).
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
