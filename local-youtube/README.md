@@ -52,3 +52,5 @@ yt-dlp uses the [Unlicense](https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE
 ## Build from source
 
 Run `Build local.ps1` to generate `extension` from the base source and local overlays. `Package local.ps1` produces the ZIP. `Build installer.ps1` requires Inno Setup 6 and produces Setup.exe. Packages exclude tests, downloaded Python dependencies, configuration, credentials and development logs. Run `node --test local-youtube/tests/extension.test.mjs` and `python -m unittest discover -s local-youtube/helper/tests` from the repository root.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
